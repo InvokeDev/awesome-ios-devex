@@ -59,6 +59,7 @@ Continuous integration, deployment pipelines, and automation tools for streamlin
 - **[Xcode Cloud](https://developer.apple.com/xcode-cloud/)** - Apple's native CI/CD service
 - **[Codemagic](https://codemagic.io/)** - Dedicated mobile CI/CD platform
 - **[Bitrise](https://bitrise.io/)** - Mobile-focused CI/CD with extensive iOS support
+- **[Macswarm](https://macswarm.com/)** - Hosted macOS VMs on Apple silicon with Xcode and iOS Simulators, so Claude Code and Codex agents can build and test iOS apps without a local Mac
 
 ### Result Parsing & Reporting
 
